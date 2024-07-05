@@ -5,7 +5,7 @@
 
 # **FAQ**
 ## How i install ?
-# it's very simple just go to ur folder type cmd in search bar and u open cmd and aftet write `pip install transformers music21 pydub flask ` and enter and wait
+# it's very simple just go to ur folder type cmd in search bar and u open cmd and after write `pip install transformers music21 pydub flask ` and enter and wait
 
 ## When the 1.1 Version Release?
 
